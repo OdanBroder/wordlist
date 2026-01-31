@@ -1,0 +1,2 @@
+[Default Router Username and Password List](https://router-network.com/default-router-passwords-list)
+[Router Default Passwords.md](https://gist.github.com/austinsonger/d70bbc36b88da097f1ce58c9add0c923)
